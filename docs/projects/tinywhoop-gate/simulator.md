@@ -2,7 +2,7 @@
 
 [Project overview](../tinywhoop-led-gate/index.md) · [GateLink wireless control](gatelink.md) · [Project log](log.md)
 
-The simulator below always shows the current `main` of the GateLink code: the site rebuilds it automatically when GateLink changes. It runs offline in the browser with an emulated gateway, so no hardware is needed. Full screen: the button at the top right of the 3D view.
+The simulator below shows the GateLink version committed to this wiki. It updates when a new simulator build is published here. It runs offline in the browser with an emulated gateway, so no hardware is needed. Full screen: the button at the top right of the 3D view.
 
 <iframe class="gatelink-sim" src="../../../assets/tinywhoopgate/gatelink-sim/index.html?demo=1" title="GateLink simulator" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
 

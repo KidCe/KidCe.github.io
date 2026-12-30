@@ -1,6 +1,6 @@
 # KidCe FPV
 
-A personal FPV website with articles, a wiki and a racing profile. The site is built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and automatically published to GitHub Pages on every push to `main` or `master`.
+A personal FPV website with articles, a wiki and a racing profile. The site is built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and published to GitHub Pages on pushes to `main` or `dev`, or on manual workflow dispatch. There is no scheduled deployment.
 
 ## Live wiki and dev preview
 
@@ -13,7 +13,10 @@ One GitHub Pages site serves two builds (`.github/workflows/deploy.yml`):
 
 Work in progress (wiki pages, GateLink simulator, Tinywhoop gate explorer/viewers) is pushed to `dev`
 and is online at `/dev/` about a minute later. The preview shows a "DEV preview" banner and is
-marked `noindex`. Its GateLink simulator is built from GateLink `dev` (or `main` while there is none).
+marked `noindex`. Each wiki branch publishes its committed GateLink simulator (including its `VERSION` file).
+To update the simulator, run `tools/build_gatelink_sim.sh` in a local checkout with the intended GateLink ref,
+verify the generated `VERSION` and preview, and commit the simulator assets to the wiki `dev` branch.
+The wiki push deploys that revision; a GateLink-only push does not deploy the website.
 Every run rebuilds both branches from their current heads, so a push to one never changes the other.
 A failing dev build keeps the previous preview and never blocks the live wiki.
 

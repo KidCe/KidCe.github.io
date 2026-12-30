@@ -3,8 +3,8 @@
 #   KidCe/GateLink $GATELINK_REF (default main; sim/) + the Assembly Explorer of this site (gate models)
 #   + kidce/tinywhoop-led-gate default branch (fallback meshes, three/esbuild location)
 #   -> docs/assets/tinywhoopgate/gatelink-sim/ of the checkout this script lives in
-# Used by .github/workflows/deploy.yml: the live wiki shows GateLink main, the dev preview GateLink dev
-# (falls back to main while GateLink has no dev branch). Needs git, node >= 20, npm.
+# Run locally with the intended GATELINK_REF and verify the resulting VERSION before committing the assets
+# to wiki dev. The deploy workflow publishes committed snapshots only. Needs git, node >= 20, npm.
 set -euo pipefail
 site="$(cd "$(dirname "$0")/.." && pwd)"
 work="${GATELINK_WORK:-$(mktemp -d)}"
